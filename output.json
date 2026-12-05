@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "platforms": [
     {
       "name": "OpenRouter",
@@ -18,7 +18,7 @@
       ],
       "rate_limits": "الموديلات المجانية: 20 طلب/دقيقة، 50 طلب/يوم",
       "signup_url": "https://openrouter.ai",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "مجمّع: مفتاح واحد لمئات الموديلات مع بدل مجاني يومي",
       "renewal": "daily"
@@ -38,7 +38,7 @@
       ],
       "rate_limits": "مجاني: 10 طلبات/دقيقة و250 طلب/يوم (Pro)",
       "signup_url": "https://aistudio.google.com",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "خطة مجانية سخية بمفتاح API وسياق ضخم",
       "renewal": "daily"
@@ -59,7 +59,7 @@
       ],
       "rate_limits": "حوالي 30 طلب/دقيقة على الخطة المجانية",
       "signup_url": "https://console.groq.com",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "أسرع استدلال في السوق مع خطة مجانية للتجربة",
       "renewal": "daily"
@@ -81,7 +81,7 @@
       ],
       "rate_limits": "مجاني بحساب GitHub: 8 آلاف توكن إدخال / 4 آلاف إخراج",
       "signup_url": "https://github.com/marketplace/models",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "تجربة مجانية لكل الموديلات بـ PAT بتاع GitHub",
       "renewal": "daily"
@@ -102,7 +102,7 @@
       ],
       "rate_limits": "خطة تجريبية مجانية: طلب/ثانية و500 ألف توكن/دقيقة",
       "signup_url": "https://console.mistral.ai",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "الخطة المجانية تتطلب تأكيد رقم الهاتف",
       "renewal": "daily"
@@ -123,7 +123,7 @@
       ],
       "rate_limits": "حوالي 30 طلب/يوم مجاناً (حسب الموديل)",
       "signup_url": "https://cloud.cerebras.ai",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "سرعة خارقة (+2000 توكن/ثانية) مع حصة يومية مجانية",
       "renewal": "daily"
@@ -143,7 +143,7 @@
       ],
       "rate_limits": "رصيد شهري مجاني صغير للاستدلال",
       "signup_url": "https://huggingface.co/join",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "مفتاح واحد لعشرات المزودين برصيد شهري مجاني",
       "renewal": "monthly"
@@ -165,7 +165,7 @@
       ],
       "rate_limits": "ادفع كما تستخدم بعد استهلاك الرصيد المجاني",
       "signup_url": "https://api.together.ai/signin",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "رصيد ترحيبي 1$ للموديلات مفتوحة المصدر",
       "renewal": "once"
@@ -185,7 +185,7 @@
       ],
       "rate_limits": "أرخص API مدفوع لكل توكن",
       "signup_url": "https://platform.deepseek.com/sign_in",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "مش مجاني لكنه الأرخص، وأحياناً فيه رصيد ترويجي"
     },
@@ -205,7 +205,7 @@
       ],
       "rate_limits": "مفتاح تجريبي: 20 طلب/دقيقة و1000 نداء/شهر",
       "signup_url": "https://dashboard.cohere.com/api-keys",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "الأقوى في RAG: تضمين + إعادة ترتيب بمفتاح مجاني واحد",
       "renewal": "monthly"
@@ -226,7 +226,7 @@
       ],
       "rate_limits": "طبقة GLM-Flash مجانية + توكنات ترحيبية",
       "signup_url": "https://open.bigmodel.cn/usercenter/signup",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "أوزان مفتوحة + طبقة flash مجانية على الـ API الرسمي",
       "renewal": "unlimited"
@@ -247,7 +247,7 @@
       ],
       "rate_limits": "توكنات مجانية لكل موديل جديد عند الإطلاق",
       "signup_url": "https://www.alibabacloud.com/en/product/modelstudio",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "منصة Qwen الرسمية: توكنات مجانية محدودة لكل موديل",
       "renewal": "once"
@@ -268,7 +268,7 @@
       ],
       "rate_limits": "خطة مجانية كاملة بسرعة استدلال خارقة للأفراد والمطورين",
       "signup_url": "https://cloud.sambanova.ai",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "أسرع استدلال لموديلات Llama و Qwen الضخمة مع مفتاح API مجاني",
       "renewal": "daily"
@@ -290,7 +290,7 @@
       ],
       "rate_limits": "10,000 وحدة عصبية (Neurons) مجانية يومياً لكل حساب",
       "signup_url": "https://dash.cloudflare.com",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "حصة يومية متجددة تدعم موديلات النصوص والصور والصوت",
       "renewal": "daily"
@@ -312,7 +312,7 @@
       ],
       "rate_limits": "مجاني بالكامل بدون مفتاح وبدون قيود مشددة",
       "signup_url": "https://pollinations.ai",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": true,
       "special_note": "API مجاني 100% متوافق مع OpenAI بدون تسجيل أو مفتاح",
       "renewal": "unlimited"
@@ -334,7 +334,7 @@
       ],
       "rate_limits": "1000 استدعاء/كريدت مجاني لكل حساب جديد",
       "signup_url": "https://build.nvidia.com",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "unlimited": false,
       "special_note": "وصول فوري لأقوى موديلات نيفيديا وموديلات مفتوحة المصدر بمفتاح تجريبي",
       "renewal": "once"
@@ -342,9 +342,152 @@
   ],
   "news": [
     {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "description": "29 نقطة و10 تعليق على Hacker News",
+      "url": "https://offlaneai.com/",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 29
+    },
+    {
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "description": "46 نقطة و19 تعليق على Hacker News",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 46
+    },
+    {
+      "title": "Who is accountable for the acts of AI systems?",
+      "description": "47 نقطة و63 تعليق على Hacker News",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 47
+    },
+    {
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "description": "45 نقطة و28 تعليق على Hacker News",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 45
+    },
+    {
       "title": "AI Victory Conditions",
-      "description": "32 نقطة و82 تعليق على Hacker News",
+      "description": "34 نقطة و97 تعليق على Hacker News",
       "url": "https://cottageindustry.ai/p/victory-conditions",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 34
+    },
+    {
+      "title": "The spectrum between coding and vibe coding",
+      "description": "156 نقطة و99 تعليق على Hacker News",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 156
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "description": "797 نقطة و563 تعليق على Hacker News",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 797
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "description": "581 نقطة و321 تعليق على Hacker News",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 581
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "description": "501 نقطة و350 تعليق على Hacker News",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 501
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "description": "29 نقطة و9 تعليق على Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 29
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "description": "359 نقطة و324 تعليق على Hacker News",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "source": "Hacker News",
+      "date": "2026-12-04",
+      "tags": [
+        "AI",
+        "مجتمع"
+      ],
+      "downloads": null,
+      "likes": 359
+    },
+    {
+      "title": "Qwen4 35B A3B – Artificial Analysis",
+      "description": "32 نقطة و1 تعليق على Hacker News",
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
       "source": "Hacker News",
       "date": "2026-12-04",
       "tags": [
@@ -355,99 +498,8 @@
       "likes": 32
     },
     {
-      "title": "The spectrum between coding and vibe coding",
-      "description": "94 نقطة و66 تعليق على Hacker News",
-      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 94
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "description": "607 نقطة و417 تعليق على Hacker News",
-      "url": "https://an.dywa.ng/ecc.html",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 607
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "description": "526 نقطة و303 تعليق على Hacker News",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 526
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "description": "397 نقطة و302 تعليق على Hacker News",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 397
-    },
-    {
-      "title": "Silicon Valley, is this your king?",
-      "description": "28 نقطة و8 تعليق على Hacker News",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 28
-    },
-    {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "description": "350 نقطة و318 تعليق على Hacker News",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 350
-    },
-    {
-      "title": "Qwen4 35B A3B – Artificial Analysis",
-      "description": "31 نقطة و1 تعليق على Hacker News",
-      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-      "source": "Hacker News",
-      "date": "2026-12-04",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 31
-    },
-    {
       "title": "Qwen4-35B-A3B",
-      "description": "955 نقطة و229 تعليق على Hacker News",
+      "description": "973 نقطة و239 تعليق على Hacker News",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hacker News",
       "date": "2026-12-04",
@@ -456,11 +508,11 @@
         "مجتمع"
       ],
       "downloads": null,
-      "likes": 955
+      "likes": 973
     },
     {
       "title": "I quit big tech to build with AI",
-      "description": "826 نقطة و431 تعليق على Hacker News",
+      "description": "839 نقطة و465 تعليق على Hacker News",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News",
       "date": "2026-12-04",
@@ -469,11 +521,11 @@
         "مجتمع"
       ],
       "downloads": null,
-      "likes": 826
+      "likes": 839
     },
     {
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "description": "259 نقطة و236 تعليق على Hacker News",
+      "description": "259 نقطة و241 تعليق على Hacker News",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
       "source": "Hacker News",
       "date": "2026-12-03",
@@ -486,7 +538,7 @@
     },
     {
       "title": "Flux 3.1 Image",
-      "description": "180 نقطة و75 تعليق على Hacker News",
+      "description": "183 نقطة و75 تعليق على Hacker News",
       "url": "https://bfl.ai/blog/flux-3-1",
       "source": "Hacker News",
       "date": "2026-12-03",
@@ -495,7 +547,7 @@
         "مجتمع"
       ],
       "downloads": null,
-      "likes": 180
+      "likes": 183
     },
     {
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
@@ -512,7 +564,7 @@
     },
     {
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "description": "562 نقطة و198 تعليق على Hacker News",
+      "description": "563 نقطة و203 تعليق على Hacker News",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "source": "Hacker News",
       "date": "2026-12-03",
@@ -521,11 +573,11 @@
         "مجتمع"
       ],
       "downloads": null,
-      "likes": 562
+      "likes": 563
     },
     {
       "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-      "description": "47 نقطة و17 تعليق على Hacker News",
+      "description": "48 نقطة و17 تعليق على Hacker News",
       "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
       "source": "Hacker News",
       "date": "2026-12-03",
@@ -534,11 +586,11 @@
         "مجتمع"
       ],
       "downloads": null,
-      "likes": 47
+      "likes": 48
     },
     {
       "title": "Mistral Crash Dynamics, aka Crashtral",
-      "description": "172 نقطة و16 تعليق على Hacker News",
+      "description": "174 نقطة و17 تعليق على Hacker News",
       "url": "https://mistral.ai/news/mistral-crash-dynamics/",
       "source": "Hacker News",
       "date": "2026-12-03",
@@ -547,7 +599,7 @@
         "مجتمع"
       ],
       "downloads": null,
-      "likes": 172
+      "likes": 174
     },
     {
       "title": "Task Force Realizing AI's Promise for All Americans",
@@ -564,7 +616,7 @@
     },
     {
       "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "description": "546 نقطة و447 تعليق على Hacker News",
+      "description": "546 نقطة و455 تعليق على Hacker News",
       "url": "https://ai-killchain.airwars.org",
       "source": "Hacker News",
       "date": "2026-12-03",
@@ -577,7 +629,7 @@
     },
     {
       "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
-      "description": "54 نقطة و38 تعليق على Hacker News",
+      "description": "54 نقطة و42 تعليق على Hacker News",
       "url": "https://github.com/adriantips/boltossource",
       "source": "Hacker News",
       "date": "2026-12-03",
@@ -613,58 +665,6 @@
       ],
       "downloads": null,
       "likes": 55
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "description": "992 نقطة و232 تعليق على Hacker News",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "Hacker News",
-      "date": "2026-12-02",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 992
-    },
-    {
-      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "description": "44 نقطة و49 تعليق على Hacker News",
-      "url": "https://therightsmonster.org/",
-      "source": "Hacker News",
-      "date": "2026-12-02",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 44
-    },
-    {
-      "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-      "description": "48 نقطة و16 تعليق على Hacker News",
-      "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
-      "source": "Hacker News",
-      "date": "2026-12-02",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 48
-    },
-    {
-      "title": "AI adoption is an org design problem",
-      "description": "193 نقطة و172 تعليق على Hacker News",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "source": "Hacker News",
-      "date": "2026-12-02",
-      "tags": [
-        "AI",
-        "مجتمع"
-      ],
-      "downloads": null,
-      "likes": 193
     }
   ],
   "deals": [
@@ -1111,7 +1111,7 @@
       "url": "https://github.com/zebbern/no-cost-ai",
       "category": "community",
       "os": "GitHub",
-      "free_text": "⭐ 2472 نجمة — 80+ free AI services for chat, image, video, voice & APIs (may sometimes include access to lead gen ai models for free)",
+      "free_text": "⭐ 2473 نجمة — 80+ free AI services for chat, image, video, voice & APIs (may sometimes include access to lead gen ai models for free)",
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
@@ -1119,7 +1119,7 @@
       "url": "https://github.com/nejib1/Free-LLM",
       "category": "community",
       "os": "GitHub",
-      "free_text": "⭐ 1230 نجمة — 77 free LLM API providers & 460+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRout",
+      "free_text": "⭐ 1234 نجمة — 77 free LLM API providers & 450+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRout",
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
@@ -1131,11 +1131,11 @@
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
-      "name": "free-ai-models",
-      "url": "https://github.com/ClawLabsAI/free-ai-models",
+      "name": "mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
       "category": "community",
       "os": "GitHub",
-      "free_text": "⭐ 307 نجمة — Daily-updated list of free AI models (free LLM APIs), ranked by quality with live status. Plus one OpenAI-compatible endpoint that routes to the best ",
+      "free_text": "⭐ 366 نجمة — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forev",
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
@@ -1147,6 +1147,22 @@
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
+      "name": "free-ai-models",
+      "url": "https://github.com/ClawLabsAI/free-ai-models",
+      "category": "community",
+      "os": "GitHub",
+      "free_text": "⭐ 307 نجمة — Daily-updated list of free AI models (free LLM APIs), ranked by quality with live status. Plus one OpenAI-compatible endpoint that routes to the best ",
+      "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
+    },
+    {
+      "name": "FreeToken",
+      "url": "https://github.com/AIPMAndy/FreeToken",
+      "category": "community",
+      "os": "GitHub",
+      "free_text": "⭐ 214 نجمة — 免费 AI API 额度大全（定期复核）：Gemini、OpenRouter、Groq、DeepSeek、硅基流动等免费 Token 申请入口与限额｜Free LLM API keys & credits 2026 ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
+      "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
+    },
+    {
       "name": "freellmapi-hub",
       "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
       "category": "community",
@@ -1155,27 +1171,11 @@
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
-      "name": "FreeToken",
-      "url": "https://github.com/AIPMAndy/FreeToken",
-      "category": "community",
-      "os": "GitHub",
-      "free_text": "⭐ 213 نجمة — 免费 AI API 额度大全（定期复核）：Gemini、OpenRouter、Groq、DeepSeek、硅基流动等免费 Token 申请入口与限额｜Free LLM API keys & credits 2026 ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
-      "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
-    },
-    {
-      "name": "mit-institute-free-ai-api",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "category": "community",
-      "os": "GitHub",
-      "free_text": "⭐ 180 نجمة — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forev",
-      "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
-    },
-    {
       "name": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "category": "community",
       "os": "GitHub",
-      "free_text": "⭐ 117185 نجمة — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "free_text": "⭐ 117220 نجمة — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
@@ -1183,7 +1183,7 @@
       "url": "https://github.com/public-api-lists/public-api-lists",
       "category": "community",
       "os": "GitHub",
-      "free_text": "⭐ 16522 نجمة — A curated list of free public APIs — searchable, community-maintained, with a free JSON API.",
+      "free_text": "⭐ 16524 نجمة — A curated list of free public APIs — searchable, community-maintained, with a free JSON API.",
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
@@ -1215,7 +1215,7 @@
       "url": "https://github.com/hanzohanzhe/Grandet",
       "category": "community",
       "os": "GitHub",
-      "free_text": "⭐ 1696 نجمة — Find the cheapest API for any model and connect it from your AI agent: Grandet Skill and an anonymous MCP server, backed by listed prices from 1,800+ ",
+      "free_text": "⭐ 1705 نجمة — Find the cheapest API for any model and connect it from your AI agent: Grandet Skill and an anonymous MCP server, backed by listed prices from 1,800+ ",
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     },
     {
@@ -1223,7 +1223,7 @@
       "url": "https://github.com/panxunying/ai-coding-welfare",
       "category": "community",
       "os": "GitHub",
-      "free_text": "⭐ 1465 نجمة — AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的中转站与公益站合集，含额度、模型、价格自动更新与一键配置脚本",
+      "free_text": "⭐ 1466 نجمة — AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的中转站与公益站合集，含额度、模型、价格自动更新与一键配置脚本",
       "benefit": "مكتشف جديد من المجتمع — القايمة بتتحدث أوتوماتيك"
     }
   ],
@@ -1337,6 +1337,12 @@
       "renewal": "daily"
     },
     {
+      "model": "tinsel-alpha",
+      "where": "OpenRouter (:free) — مجاني ببدل يومي · سياق 1024k توكن",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "renewal": "daily"
+    },
+    {
       "model": "particle-1",
       "where": "OpenRouter (:free) — مجاني ببدل يومي · سياق 1024k توكن",
       "url": "https://openrouter.ai/particle-ai/particle-1:free",
@@ -1355,56 +1361,50 @@
       "renewal": "daily"
     },
     {
-      "model": "flint-latest",
-      "where": "OpenRouter (:free) — مجاني ببدل يومي · سياق 256k توكن",
-      "url": "https://openrouter.ai/~recursive/flint-latest:free",
-      "renewal": "daily"
-    },
-    {
       "model": "Qwen4-35B-A3B — ترند هالفترة",
-      "where": "Hugging Face (Qwen) — 12 تحميل · 4106 لايك · مفتوح المصدر",
+      "where": "Hugging Face (Qwen) — 33,535 تحميل · 4376 لايك · مفتوح المصدر",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "renewal": "monthly"
     },
     {
       "model": "granite-docling-v2-2b — ترند هالفترة",
-      "where": "Hugging Face (ibm-granite) — 6,054 تحميل · 497 لايك · مفتوح المصدر",
+      "where": "Hugging Face (ibm-granite) — 9,540 تحميل · 507 لايك · مفتوح المصدر",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
       "renewal": "monthly"
     },
     {
       "model": "cellgemma-e4b — ترند هالفترة",
-      "where": "Hugging Face (google) — 6,108 تحميل · 511 لايك · مفتوح المصدر",
+      "where": "Hugging Face (google) — 11,348 تحميل · 520 لايك · مفتوح المصدر",
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "renewal": "monthly"
     },
     {
       "model": "medgemma-2-26B-A4B-it — ترند هالفترة",
-      "where": "Hugging Face (google) — 1 تحميل · 261 لايك · مفتوح المصدر",
+      "where": "Hugging Face (google) — 2,280 تحميل · 281 لايك · مفتوح المصدر",
       "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
       "renewal": "monthly"
     },
     {
-      "model": "Mistral-Multimodal-Embed-1B — ترند هالفترة",
-      "where": "Hugging Face (mistralai) — 5,017 تحميل · 496 لايك · مفتوح المصدر",
-      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-      "renewal": "monthly"
-    },
-    {
       "model": "Qwen4-35B-A3B-FP8 — ترند هالفترة",
-      "where": "Hugging Face (Qwen) — 10 تحميل · 414 لايك · مفتوح المصدر",
+      "where": "Hugging Face (Qwen) — 18,379 تحميل · 447 لايك · مفتوح المصدر",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
       "renewal": "monthly"
     },
     {
+      "model": "Mistral-Multimodal-Embed-1B — ترند هالفترة",
+      "where": "Hugging Face (mistralai) — 6,338 تحميل · 506 لايك · مفتوح المصدر",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "renewal": "monthly"
+    },
+    {
       "model": "medgemma-2-E4B-it — ترند هالفترة",
-      "where": "Hugging Face (google) — 10 تحميل · 173 لايك · مفتوح المصدر",
+      "where": "Hugging Face (google) — 1,886 تحميل · 182 لايك · مفتوح المصدر",
       "url": "https://huggingface.co/google/medgemma-2-E4B-it",
       "renewal": "monthly"
     },
     {
       "model": "Qwen3.8-27B — ترند هالفترة",
-      "where": "Hugging Face (Qwen) — 4,634,656 تحميل · 20990 لايك · مفتوح المصدر",
+      "where": "Hugging Face (Qwen) — 4,519,554 تحميل · 20993 لايك · مفتوح المصدر",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
       "renewal": "monthly"
     }
